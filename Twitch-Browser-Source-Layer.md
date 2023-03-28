@@ -4,6 +4,8 @@ TI4-Streamer-Buddy provides web pages one can add to Twitch streams as a "Browse
 
 Download the streamer buddy app from [releases](https://github.com/TI4-Online/TI4-Streamer-Buddy/releases).
 
+Run the app.  You can minimize the window, but buddy needs to stay running while the game is active.
+
 ### Tabletop Playground
 
 Open the TI4 mod and start a game.  On the in-game console click "Streamer" then "Activate Buddy" to start sending game data to it.
