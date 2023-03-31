@@ -16,6 +16,9 @@ When setting up your stream, click "Edit" on the "Gameplay" scene then "+ Add La
 
 Choose "Browser Source", then "Add".
 
-Back on the scene editor stretch the browser source rectangle to the stream edges, then in the "Webpage" section on the right set the "paste link here" to be http://localhost:8080/overlay/scenes/sidebar.html
+Back on the scene editor stretch the browser source rectangle to the stream edges, then in the "Webpage" section on the right set the "paste link here" to be ONE of (bottom adds player resources display):
+
+* http://localhost:8080/overlay/scenes/sidebar.html
+* http://localhost:8080/overlay/scenes/side-bottom.html
 
 Save the scene, you're ready to stream!
