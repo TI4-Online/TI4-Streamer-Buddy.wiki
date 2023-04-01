@@ -12,6 +12,8 @@ Open the TI4 mod and start a game.  On the in-game console click "Streamer" then
 
 ### Twitch Studio
 
+**(If preferred, this layer could be added to OBS instead of Twitch Studio.)**
+
 When setting up your stream, click "Edit" on the "Gameplay" scene then "+ Add Layer".
 
 Choose "Browser Source", then "Add".
