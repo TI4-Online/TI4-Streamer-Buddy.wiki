@@ -10,9 +10,23 @@ Run the app.  You can minimize the window, but buddy needs to stay running while
 
 Open the TI4 mod and start a game.  On the in-game console click "Streamer" then "Activate Buddy" to start sending game data to it.
 
+### OBS
+
+Add browser source, configure with one of the following (you can change the size later by right clicking and select "properties"):
+
+##### Sidebar only:
+1. Width: 600
+1. Height: 2000
+1. URL: http://localhost:8080/overlay/scenes/sidebar.html
+
+##### Side and bottom bars:
+1. Width: 1600
+1. Height: 2000
+1. URL: http://localhost:8080/overlay/scenes/side-bottom.html
+
 ### Twitch Studio
 
-**(If preferred, this layer could be added to OBS instead of Twitch Studio.)**
+**(If not using OBS)**
 
 When setting up your stream, click "Edit" on the "Gameplay" scene then "+ Add Layer".
 
