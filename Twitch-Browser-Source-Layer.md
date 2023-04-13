@@ -20,7 +20,7 @@ Add browser source, configure with one of the following (you can change the size
 1. URL: http://localhost:8080/overlay/scenes/sidebar.html
 
 ##### Side and bottom bars:
-1. Width: 1600
+1. Width: 2500
 1. Height: 2000
 1. URL: http://localhost:8080/overlay/scenes/side-bottom.html
 
