@@ -24,6 +24,8 @@ Add browser source, configure with one of the following (you can change the size
 1. Height: 2000
 1. URL: http://localhost:8080/overlay/scenes/side-bottom.html
 
+Streamer Buddy **must** be running first, it serves the above URLs.  If it wasn't, start it then open "properties" on the browser source.  Scroll to the bottom and "refresh cache of current page".
+
 ### Twitch Studio
 
 **(If not using OBS)**
